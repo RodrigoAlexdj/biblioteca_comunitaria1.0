@@ -13,7 +13,7 @@ app.use(cors()); // Permite requisições de outras origens
 const db = mysql.createConnection({
     host: 'localhost',
     user: 'root',
-    password: 'adminJI2025#', // Sua senha do MySQL
+    password: '08233m99k1jd1', // Sua senha do MySQL
     database: 'biblioteca_comunitaria'
 });
 

@@ -2,7 +2,7 @@ const  mysql = require('mysql2');
 const connection = mysql.createConnection({
     host: "localhost",
     user: "root",
-    password: "adminJI2025#",
+    password: "08233m99k1jd1",
     database:"biblioteca_comunitaria"
 
 });
